@@ -1,0 +1,26 @@
+{
+  "simulated": true,
+  "seed": 42,
+  "trials": 3,
+  "cycles": 20,
+  "noise": {
+    "x_resolution": 0.001,
+    "y_resolution": 0.01,
+    "x_jitter": 0.0003,
+    "y_jitter": 0.18,
+    "bias_sd": 0.04
+  },
+  "realized_response_bias": 0.035175918994513146,
+  "raw_trial_quantity": "elapsed time for 20 cycles (s)",
+  "version": "0.1.0",
+  "experiment": "Compound Pendulum",
+  "variant": "A",
+  "equation": "2*pi*sqrt((0.08+x**2)/(9.81*x))",
+  "fit_x": "x**2",
+  "fit_y": "x*y**2",
+  "constant_formula": "4*pi**2/slope",
+  "accepted": 9.81,
+  "x_label": "Pivot distance h from centre of mass (m)",
+  "y_label": "Period T (s)",
+  "points": 10
+}

@@ -1,0 +1,29 @@
+{
+  "slope": 4.040065598833898,
+  "intercept": 0.3231237870497353,
+  "slope_se": 0.014063788477908632,
+  "intercept_se": 0.0014855824653396024,
+  "covariance": [
+    [
+      0.0001977901463513556,
+      -1.6649895403798578e-05
+    ],
+    [
+      -1.6649895403798578e-05,
+      2.206955261324491e-06
+    ]
+  ],
+  "residual_sd": 0.002837910721271731,
+  "r_squared": 0.9999030660957801,
+  "constant": 9.771726878828963,
+  "constant_se": 0.03401615555954153,
+  "percent_error": 0.39014394669763375,
+  "slope_ci95": [
+    4.007634444447204,
+    4.072496753220593
+  ],
+  "warnings": [
+    "Uncertainties are 1-sigma OLS regression uncertainties. Shared calibration bias and x measurement uncertainty are not included; this is not a complete uncertainty budget.",
+    "Transformed data may be heteroscedastic; unweighted OLS is an introductory approximation."
+  ]
+}

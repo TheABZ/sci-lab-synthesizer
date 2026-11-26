@@ -1,0 +1,27 @@
+{
+  "query": "Compound Pendulum",
+  "theory": "The parallel-axis theorem gives T = 2*pi*sqrt((k^2+h^2)/(g*h)). Here k^2 = 0.080 m^2. Linearizing gives h*T^2 = (4*pi^2/g)h^2 + 4*pi^2*k^2/g. The intercept/slope ratio estimates k^2.",
+  "equation": "2*pi*sqrt((0.08+x**2)/(9.81*x))",
+  "variants": {
+    "A": "Physical pendulum: period vs. pivot distance",
+    "B": "Kater principle: conjugate equal-period pivots"
+  },
+  "summary": "",
+  "equations_from_source": [],
+  "references": [
+    {
+      "title": "OpenStax science textbook: background reading",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+      "source": "built-in reading",
+      "authors": "OpenStax",
+      "year": "n.d."
+    }
+  ],
+  "youtube_search": "https://www.youtube.com/results?search_query=Compound+Pendulum+undergraduate+laboratory+demonstration",
+  "providers": {
+    "wikipedia": "offline: built-in fallback",
+    "crossref": "offline: built-in fallback",
+    "openalex": "offline: built-in fallback"
+  },
+  "retrieved_at": "2026-11-26T13:56:28.449125+00:00"
+}
